@@ -1,0 +1,160 @@
+task_execution_id,execution_id,task_id,source_status,status_group,started_at,started_at_utc,ended_at,ended_at_utc,duration_sec_clean,failure_reason,notes,is_failed,is_succeeded
+exec_1775910659_task_0,exec_1775910659,task_0,running,running,1775910659,2026-04-11 12:30:59,,,,,go_to_marker,0,0
+exec_1775910691_task_0,exec_1775910691,task_0,running,running,1775910691,2026-04-11 12:31:31,,,,,go_to_marker,0,0
+exec_1775910980_task_0,exec_1775910980,task_0,running,running,1775910980,2026-04-11 12:36:20,,,,,go_to_marker,0,0
+exec_c91d6ec0b596_task_0,exec_c91d6ec0b596,task_0,running,running,1775911098,2026-04-11 12:38:18,,,,,go_to_marker,0,0
+exec_ed359a7d803e_task_0,exec_ed359a7d803e,task_0,running,running,1775911150,2026-04-11 12:39:10,,,,,go_to_marker,0,0
+exec_abad4061c300_task_0,exec_abad4061c300,step_mission_mission_1_0__block_1003,failed,failed,1775911283,2026-04-11 12:41:23,1775911294,2026-04-11 12:41:34,11.0,nav_aborted,go_to_marker,1,0
+exec_abad4061c300_task_1,exec_abad4061c300,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_abad4061c300_task_2,exec_abad4061c300,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_abad4061c300_task_3,exec_abad4061c300,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_7f0ce7d7fc00_task_0,exec_7f0ce7d7fc00,step_mission_mission_1_0__block_1003,failed,failed,1775911452,2026-04-11 12:44:12,1775911523,2026-04-11 12:45:23,71.0,nav_aborted,go_to_marker,1,0
+exec_7f0ce7d7fc00_task_1,exec_7f0ce7d7fc00,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_7f0ce7d7fc00_task_2,exec_7f0ce7d7fc00,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_7f0ce7d7fc00_task_3,exec_7f0ce7d7fc00,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_e58fcb88e6f7_task_0,exec_e58fcb88e6f7,task_0,running,running,1775911672,2026-04-11 12:47:52,,,,,go_to_marker,0,0
+exec_3761983b1a14_task_0,exec_3761983b1a14,step_mission_mission_1_0__block_1003,running,running,1775911687,2026-04-11 12:48:07,,,,,go_to_marker,0,0
+exec_3761983b1a14_task_1,exec_3761983b1a14,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_3761983b1a14_task_2,exec_3761983b1a14,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_3761983b1a14_task_3,exec_3761983b1a14,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_8f65454bea7d_task_0,exec_8f65454bea7d,step_mission_mission_1_0__block_1003,failed,failed,1775912427,2026-04-11 13:00:27,1775912437,2026-04-11 13:00:37,10.0,nav_aborted,go_to_marker,1,0
+exec_8f65454bea7d_task_1,exec_8f65454bea7d,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_8f65454bea7d_task_2,exec_8f65454bea7d,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_8f65454bea7d_task_3,exec_8f65454bea7d,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_60e018b5080f_task_0,exec_60e018b5080f,step_mission_mission_1_0__block_1003,failed,failed,1775914017,2026-04-11 13:26:57,1775914018,2026-04-11 13:26:58,1.0,nav_aborted,go_to_marker,1,0
+exec_60e018b5080f_task_1,exec_60e018b5080f,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_60e018b5080f_task_2,exec_60e018b5080f,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_60e018b5080f_task_3,exec_60e018b5080f,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_1d13d98816c7_task_0,exec_1d13d98816c7,step_mission_mission_1_0__block_1003,failed,failed,1775915801,2026-04-11 13:56:41,1775915802,2026-04-11 13:56:42,1.0,nav_aborted,go_to_marker,1,0
+exec_1d13d98816c7_task_1,exec_1d13d98816c7,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_1d13d98816c7_task_2,exec_1d13d98816c7,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_1d13d98816c7_task_3,exec_1d13d98816c7,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_cb9809773f71_task_0,exec_cb9809773f71,step_mission_mission_1_0__block_1003,running,running,1775916982,2026-04-11 14:16:22,,,,,go_to_marker,0,0
+exec_cb9809773f71_task_1,exec_cb9809773f71,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_cb9809773f71_task_2,exec_cb9809773f71,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_cb9809773f71_task_3,exec_cb9809773f71,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_550f260b8a8d_task_0,exec_550f260b8a8d,step_mission_mission_1_0__block_1003,failed,failed,1775917325,2026-04-11 14:22:05,1775917722,2026-04-11 14:28:42,397.0,nav_aborted,go_to_marker,1,0
+exec_550f260b8a8d_task_1,exec_550f260b8a8d,step_mission_mission_1_0__block_1004,pending,pending,,,,,,,wait_duration,0,0
+exec_550f260b8a8d_task_2,exec_550f260b8a8d,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_550f260b8a8d_task_3,exec_550f260b8a8d,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775932941_task_0,exec_1775932941,step_mission_mission_2_0__block_1000,completed,succeeded,1775932941,2026-04-11 18:42:21,1775932960,2026-04-11 18:42:40,19.0,,go_to_marker,0,1
+exec_1775932941_task_1,exec_1775932941,step_mission_mission_2_0__block_1001,completed,succeeded,1775932960,2026-04-11 18:42:40,1775932963,2026-04-11 18:42:43,3.0,,wait_duration,0,1
+exec_1775932941_task_2,exec_1775932941,step_mission_mission_2_0__block_1002,running,running,1775932963,2026-04-11 18:42:43,,,,,plc_wait_signal,0,0
+exec_1775932941_task_3,exec_1775932941,step_mission_mission_2_0__block_1003,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775933304_task_0,exec_1775933304,step_mission_mission_1_0__block_1003,completed,succeeded,1775933304,2026-04-11 18:48:24,1775933321,2026-04-11 18:48:41,17.0,,go_to_marker,0,1
+exec_1775933304_task_1,exec_1775933304,step_mission_mission_1_0__block_1004,running,running,1775933321,2026-04-11 18:48:41,,,,,wait_duration,0,0
+exec_1775933304_task_2,exec_1775933304,step_mission_mission_1_0__block_1005,pending,pending,,,,,,,plc_trigger,0,0
+exec_1775933304_task_3,exec_1775933304,step_mission_mission_1_0__block_1006,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775933407_task_0,exec_1775933407,step_mission_mission_1_0__block_1000,running,running,1775933407,2026-04-11 18:50:07,,,,,go_to_marker,0,0
+exec_1775933407_task_1,exec_1775933407,step_mission_mission_1_0__block_1001,pending,pending,,,,,,,wait_duration,0,0
+exec_1775933407_task_2,exec_1775933407,step_mission_mission_1_0__block_1003,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775934104_task_0,exec_1775934104,step_mission_mission_1_0__block_1000,completed,succeeded,1775934104,2026-04-11 19:01:44,1775934123,2026-04-11 19:02:03,19.0,,go_to_marker,0,1
+exec_1775934104_task_1,exec_1775934104,step_mission_mission_1_0__block_1001,running,running,1775934123,2026-04-11 19:02:03,,,,,wait_duration,0,0
+exec_1775934104_task_2,exec_1775934104,step_mission_mission_1_0__block_1003,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775934295_task_0,exec_1775934295,step_mission_mission_1_0__block_1000,completed,succeeded,1775934295,2026-04-11 19:04:55,1775934314,2026-04-11 19:05:14,19.0,,go_to_marker,0,1
+exec_1775934295_task_1,exec_1775934295,step_mission_mission_1_0__block_1001,completed,succeeded,1775934314,2026-04-11 19:05:14,1775934316,2026-04-11 19:05:16,2.0,,wait_duration,0,1
+exec_1775934295_task_2,exec_1775934295,step_mission_mission_1_0__block_1003,completed,succeeded,1775934316,2026-04-11 19:05:16,1775934334,2026-04-11 19:05:34,18.0,,go_to_marker,0,1
+exec_1775934510_task_0,exec_1775934510,step_mission_mission_1_1775934474496_0__block_1000,completed,succeeded,1775934510,2026-04-11 19:08:30,1775934515,2026-04-11 19:08:35,5.0,,go_to_marker,0,1
+exec_1775934510_task_1,exec_1775934510,step_mission_mission_1_1775934474496_0__block_1003,completed,succeeded,1775934515,2026-04-11 19:08:35,1775934539,2026-04-11 19:08:59,24.0,,go_to_marker,0,1
+exec_1775934510_task_2,exec_1775934510,step_mission_mission_1_1775934474496_0__block_1000,completed,succeeded,1775934539,2026-04-11 19:08:59,1775934540,2026-04-11 19:09:00,1.0,,wait_duration,0,1
+exec_1775934510_task_3,exec_1775934510,step_mission_mission_1_1775934474496_0__block_1002,completed,succeeded,1775934540,2026-04-11 19:09:00,1775934562,2026-04-11 19:09:22,22.0,,go_to_marker,0,1
+exec_1775934510_task_4,exec_1775934510,step_mission_mission_1_1775934474496_0__block_1003,completed,succeeded,1775934562,2026-04-11 19:09:22,1775934564,2026-04-11 19:09:24,2.0,,wait_duration,0,1
+exec_1775934510_task_5,exec_1775934510,step_mission_mission_1_1775934474496_0__block_1004,completed,succeeded,1775934564,2026-04-11 19:09:24,1775934602,2026-04-11 19:10:02,38.0,,go_to_marker,0,1
+exec_1775934793_task_0,exec_1775934793,step_mission_mission_2_0__block_1000,running,running,1775934793,2026-04-11 19:13:13,,,,,follow_path,0,0
+exec_1775935212_task_0,exec_1775935212,step_mission_mission_2_0__block_1000,running,running,1775935212,2026-04-11 19:20:12,,,,,follow_path,0,0
+exec_1775935362_task_0,exec_1775935362,step_mission_mission_2_0__block_1000,running,running,1775935362,2026-04-11 19:22:42,,,,,follow_path,0,0
+exec_1775935609_task_0,exec_1775935609,step_mission_mission_2_0__block_1000,running,running,1775935609,2026-04-11 19:26:49,,,,,follow_path,0,0
+exec_1775935777_task_0,exec_1775935777,step_mission_mission_2_0__block_1000,failed,failed,1775935777,2026-04-11 19:29:37,1775935961,2026-04-11 19:32:41,184.0,disconnect_stale_odom_scan,follow_path,1,0
+exec_1775936043_task_0,exec_1775936043,step_mission_mission_1_0__block_1000,completed,succeeded,1775936043,2026-04-11 19:34:03,1775936047,2026-04-11 19:34:07,4.0,,go_to_marker,0,1
+exec_1775936043_task_1,exec_1775936043,step_mission_mission_1_0__block_1001,completed,succeeded,1775936047,2026-04-11 19:34:07,1775936049,2026-04-11 19:34:09,2.0,,wait_duration,0,1
+exec_1775936043_task_2,exec_1775936043,step_mission_mission_1_0__block_1002,canceled,canceled,1775936049,2026-04-11 19:34:09,1775936114,2026-04-11 19:35:14,65.0,,follow_path,0,0
+exec_1775936043_task_3,exec_1775936043,step_mission_mission_1_0__block_1003,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775936117_task_0,exec_1775936117,step_mission_mission_1_0__block_1000,completed,succeeded,1775936117,2026-04-11 19:35:17,1775936125,2026-04-11 19:35:25,8.0,,go_to_marker,0,1
+exec_1775936117_task_1,exec_1775936117,step_mission_mission_1_0__block_1001,completed,succeeded,1775936125,2026-04-11 19:35:25,1775936127,2026-04-11 19:35:27,2.0,,wait_duration,0,1
+exec_1775936117_task_2,exec_1775936117,step_mission_mission_1_0__block_1002,running,running,1775936127,2026-04-11 19:35:27,,,,,follow_path,0,0
+exec_1775936117_task_3,exec_1775936117,step_mission_mission_1_0__block_1003,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775936613_task_0,exec_1775936613,step_mission_looped_0__block_6_loop0,failed,failed,1775936613,2026-04-11 19:43:33,1775936614,2026-04-11 19:43:34,1.0,nav_aborted,go_to_marker,1,0
+exec_1775936613_task_1,exec_1775936613,step_mission_looped_0__block_7_loop0,pending,pending,,,,,,,wait_duration,0,0
+exec_1775936613_task_2,exec_1775936613,step_mission_looped_0__block_8_loop0,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775936613_task_3,exec_1775936613,step_mission_looped_0__block_6_loop1,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775936613_task_4,exec_1775936613,step_mission_looped_0__block_7_loop1,pending,pending,,,,,,,wait_duration,0,0
+exec_1775936613_task_5,exec_1775936613,step_mission_looped_0__block_8_loop1,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775936782_task_0,exec_1775936782,step_mission_merker_0__block_1000,completed,succeeded,1775936782,2026-04-11 19:46:22,1775936786,2026-04-11 19:46:26,4.0,nav_aborted,go_to_marker,0,1
+exec_1775936782_task_1,exec_1775936782,step_mission_merker_0__block_1001,running,running,1775936786,2026-04-11 19:46:26,,,,,go_to_marker,0,0
+exec_1775938228_task_0,exec_1775938228,step_mission_fllow_path_0__block_0,canceled,canceled,1775938228,2026-04-11 20:10:28,1775938235,2026-04-11 20:10:35,7.0,,follow_path,0,0
+exec_1775938237_task_0,exec_1775938237,step_mission_merker_0__block_1000,completed,succeeded,1775938237,2026-04-11 20:10:37,1775938242,2026-04-11 20:10:42,5.0,,go_to_marker,0,1
+exec_1775938237_task_1,exec_1775938237,step_mission_merker_0__block_1001,completed,succeeded,1775938242,2026-04-11 20:10:42,1775938266,2026-04-11 20:11:06,24.0,,go_to_marker,0,1
+exec_1775938402_task_0,exec_1775938402,step_mission_merker_0__block_1000,failed,failed,1775938402,2026-04-11 20:13:22,1775938403,2026-04-11 20:13:23,1.0,nav_aborted,go_to_marker,1,0
+exec_1775938402_task_1,exec_1775938402,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775938484_task_0,exec_1775938484,step_mission_merker_0__block_1000,completed,succeeded,1775938484,2026-04-11 20:14:44,1775938488,2026-04-11 20:14:48,4.0,,go_to_marker,0,1
+exec_1775938484_task_1,exec_1775938484,step_mission_merker_0__block_1001,completed,succeeded,1775938488,2026-04-11 20:14:48,1775938512,2026-04-11 20:15:12,24.0,,go_to_marker,0,1
+exec_1775939108_task_0,exec_1775939108,step_mission_fllow_path_0__block_0,running,running,1775939108,2026-04-11 20:25:08,,,,,follow_path,0,0
+exec_1775939274_task_0,exec_1775939274,step_mission_mission_1_0__block_1000,completed,succeeded,1775939274,2026-04-11 20:27:54,1775939339,2026-04-11 20:28:59,65.0,nav_aborted,go_to_marker,0,1
+exec_1775939274_task_1,exec_1775939274,step_mission_mission_1_0__block_1001,running,running,1775939339,2026-04-11 20:28:59,,,,,wait_duration,0,0
+exec_1775939274_task_2,exec_1775939274,step_mission_mission_1_0__block_1002,pending,pending,,,,,,,follow_path,0,0
+exec_1775939274_task_3,exec_1775939274,step_mission_mission_1_0__block_1003,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775939555_task_0,exec_1775939555,step_mission_mission_1_0__block_1000,completed,succeeded,1775939555,2026-04-11 20:32:35,1775939576,2026-04-11 20:32:56,21.0,,go_to_marker,0,1
+exec_1775939555_task_1,exec_1775939555,step_mission_mission_1_0__block_1001,completed,succeeded,1775939576,2026-04-11 20:32:56,1775939578,2026-04-11 20:32:58,2.0,,wait_duration,0,1
+exec_1775939555_task_2,exec_1775939555,step_mission_mission_1_0__block_1002,completed,succeeded,1775939578,2026-04-11 20:32:58,1775939600,2026-04-11 20:33:20,22.0,,follow_path,0,1
+exec_1775939555_task_3,exec_1775939555,step_mission_mission_1_0__block_1003,completed,succeeded,1775939600,2026-04-11 20:33:20,1775939640,2026-04-11 20:34:00,40.0,,go_to_marker,0,1
+exec_1775939709_task_0,exec_1775939709,step_mission_looped_0__block_6_loop0,completed,succeeded,1775939709,2026-04-11 20:35:09,1775939713,2026-04-11 20:35:13,4.0,,go_to_marker,0,1
+exec_1775939709_task_1,exec_1775939709,step_mission_looped_0__block_7_loop0,completed,succeeded,1775939713,2026-04-11 20:35:13,1775939715,2026-04-11 20:35:15,2.0,,wait_duration,0,1
+exec_1775939709_task_2,exec_1775939709,step_mission_looped_0__block_8_loop0,completed,succeeded,1775939715,2026-04-11 20:35:15,1775939730,2026-04-11 20:35:30,15.0,,go_to_marker,0,1
+exec_1775939709_task_3,exec_1775939709,step_mission_looped_0__block_6_loop1,completed,succeeded,1775939730,2026-04-11 20:35:30,1775939747,2026-04-11 20:35:47,17.0,,go_to_marker,0,1
+exec_1775939709_task_4,exec_1775939709,step_mission_looped_0__block_7_loop1,completed,succeeded,1775939747,2026-04-11 20:35:47,1775939749,2026-04-11 20:35:49,2.0,,wait_duration,0,1
+exec_1775939709_task_5,exec_1775939709,step_mission_looped_0__block_8_loop1,completed,succeeded,1775939749,2026-04-11 20:35:49,1775939764,2026-04-11 20:36:04,15.0,,go_to_marker,0,1
+exec_1775940251_task_0,exec_1775940251,step_mission_all_in_0__block_1000,failed,failed,1775940251,2026-04-11 20:44:11,1775940252,2026-04-11 20:44:12,1.0,nav_aborted,go_to_marker,1,0
+exec_1775940251_task_1,exec_1775940251,step_mission_all_in_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775940251_task_2,exec_1775940251,step_mission_all_in_1__block_1_loop0,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775940251_task_3,exec_1775940251,step_mission_all_in_1__block_2_loop0,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775940251_task_4,exec_1775940251,step_mission_all_in_1__block_1_loop1,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775940251_task_5,exec_1775940251,step_mission_all_in_1__block_2_loop1,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775940259_task_0,exec_1775940259,step_mission_merker_0__block_1000,failed,failed,1775940259,2026-04-11 20:44:19,1775940260,2026-04-11 20:44:20,1.0,nav_aborted,go_to_marker,1,0
+exec_1775940259_task_1,exec_1775940259,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775941383_task_0,exec_1775941383,step_mission_mission_1_0__block_1000,failed,failed,1775941383,2026-04-11 21:03:03,1775941384,2026-04-11 21:03:04,1.0,nav_aborted,go_to_marker,1,0
+exec_1775941383_task_1,exec_1775941383,step_mission_mission_1_0__block_1001,pending,pending,,,,,,,wait_duration,0,0
+exec_1775941383_task_2,exec_1775941383,step_mission_mission_1_0__block_1002,pending,pending,,,,,,,follow_path,0,0
+exec_1775941383_task_3,exec_1775941383,step_mission_mission_1_0__block_1003,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775941541_task_0,exec_1775941541,step_mission_merker_0__block_1000,failed,failed,1775941541,2026-04-11 21:05:41,1775941542,2026-04-11 21:05:42,1.0,nav_aborted,go_to_marker,1,0
+exec_1775941541_task_1,exec_1775941541,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775941620_task_0,exec_1775941620,step_mission_merker_0__block_1000,failed,failed,1775941620,2026-04-11 21:07:00,1775941620,2026-04-11 21:07:00,0.0,nav_aborted,go_to_marker,1,0
+exec_1775941620_task_1,exec_1775941620,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775941712_task_0,exec_1775941712,step_mission_merker_0__block_1000,completed,succeeded,1775941712,2026-04-11 21:08:32,1775941718,2026-04-11 21:08:38,6.0,,go_to_marker,0,1
+exec_1775941712_task_1,exec_1775941712,step_mission_merker_0__block_1001,completed,succeeded,1775941718,2026-04-11 21:08:38,1775941745,2026-04-11 21:09:05,27.0,,go_to_marker,0,1
+exec_1775941808_task_0,exec_1775941808,step_mission_merker_0__block_1000,failed,failed,1775941808,2026-04-11 21:10:08,1775941809,2026-04-11 21:10:09,1.0,nav_aborted,go_to_marker,1,0
+exec_1775941808_task_1,exec_1775941808,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775942511_task_0,exec_1775942511,step_mission_merker_0__block_1000,completed,succeeded,1775942511,2026-04-11 21:21:51,1775942516,2026-04-11 21:21:56,5.0,,go_to_marker,0,1
+exec_1775942511_task_1,exec_1775942511,step_mission_merker_0__block_1001,completed,succeeded,1775942516,2026-04-11 21:21:56,1775942542,2026-04-11 21:22:22,26.0,,go_to_marker,0,1
+exec_1775942551_task_0,exec_1775942551,step_mission_merker_0__block_1000,failed,failed,1775942551,2026-04-11 21:22:31,1775942570,2026-04-11 21:22:50,19.0,nav_aborted,go_to_marker,1,0
+exec_1775942551_task_1,exec_1775942551,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775942633_task_0,exec_1775942633,step_mission_merker_0__block_1000,failed,failed,1775942633,2026-04-11 21:23:53,1775942651,2026-04-11 21:24:11,18.0,nav_aborted,go_to_marker,1,0
+exec_1775942633_task_1,exec_1775942633,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775945364_task_0,exec_1775945364,step_mission_merker_0__block_1000,failed,failed,1775945364,2026-04-11 22:09:24,1775945364,2026-04-11 22:09:24,0.0,nav_aborted,go_to_marker,1,0
+exec_1775945364_task_1,exec_1775945364,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775959755_task_0,exec_1775959755,step_mission_merker_0__block_1000,failed,failed,1775959755,2026-04-12 02:09:15,1775959802,2026-04-12 02:10:02,47.0,nav_aborted,go_to_marker,1,0
+exec_1775959755_task_1,exec_1775959755,step_mission_merker_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775959868_task_0,exec_1775959868,step_mission_marker_copy_0__block_1000,failed,failed,1775959868,2026-04-12 02:11:08,1775959901,2026-04-12 02:11:41,33.0,nav_aborted,go_to_marker,1,0
+exec_1775959868_task_1,exec_1775959868,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775962578_task_0,exec_1775962578,step_mission_marker_copy_0__block_1000,failed,failed,1775962578,2026-04-12 02:56:18,1775962579,2026-04-12 02:56:19,1.0,nav_aborted,go_to_marker,1,0
+exec_1775962578_task_1,exec_1775962578,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775966761_task_0,exec_1775966761,step_mission_marker_copy_0__block_1000,failed,failed,1775966761,2026-04-12 04:06:01,1775966761,2026-04-12 04:06:01,0.0,nav_aborted,go_to_marker,1,0
+exec_1775966761_task_1,exec_1775966761,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775967236_task_0,exec_1775967236,step_mission_marker_copy_0__block_1000,failed,failed,1775967236,2026-04-12 04:13:56,1775967267,2026-04-12 04:14:27,31.0,nav_aborted,go_to_marker,1,0
+exec_1775967236_task_1,exec_1775967236,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775967583_task_0,exec_1775967583,step_mission_marker_copy_0__block_1000,failed,failed,1775967583,2026-04-12 04:19:43,1775967612,2026-04-12 04:20:12,29.0,nav_aborted,go_to_marker,1,0
+exec_1775967583_task_1,exec_1775967583,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775968497_task_0,exec_1775968497,step_mission_marker_copy_0__block_1000,failed,failed,1775968497,2026-04-12 04:34:57,1775968498,2026-04-12 04:34:58,1.0,nav_aborted,go_to_marker,1,0
+exec_1775968497_task_1,exec_1775968497,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775968689_task_0,exec_1775968689,step_mission_marker_copy_1775968675019_1__block_1000,running,running,1775968689,2026-04-12 04:38:09,,,,,follow_path,0,0
+exec_1775968689_task_1,exec_1775968689,step_mission_marker_copy_0__block_1000,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775968689_task_2,exec_1775968689,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775968777_task_0,exec_1775968777,step_mission_marker_copy_1775968675019_1__block_1000,running,running,1775968777,2026-04-12 04:39:37,,,,,follow_path,0,0
+exec_1775968777_task_1,exec_1775968777,step_mission_marker_copy_0__block_1000,pending,pending,,,,,,,go_to_marker,0,0
+exec_1775968777_task_2,exec_1775968777,step_mission_marker_copy_0__block_1001,pending,pending,,,,,,,go_to_marker,0,0
+exec_existing_task_0,exec_existing,task_0,canceled,canceled,1778214603,2026-05-08 04:30:03,1778214608,2026-05-08 04:30:08,5.0,,,0,0
+exec_1777254028_task_0,exec_1777254028,task_restart,running,running,1777254028,2026-04-27 01:40:28,,,,,go_to_marker,0,0
+exec_manual_task_0,exec_manual,task_0,completed,succeeded,1778214608,2026-05-08 04:30:08,1778214608,2026-05-08 04:30:08,0.0,,,0,1
+exec_manual_task_1,exec_manual,task_1,pending,pending,,,,,,,,0,0
+exec_failure_task_0,exec_failure,task_0,failed,failed,1778214603,2026-05-08 04:30:03,1778214608,2026-05-08 04:30:08,5.0,test_failure,,1,0
+exec_auto_task_0,exec_auto,task_0,failed,failed,1778214605,2026-05-08 04:30:05,1778214608,2026-05-08 04:30:08,3.0,pre_nav_failed,,1,0
+exec_auto_task_1,exec_auto,task_1,running,running,1778214608,2026-05-08 04:30:08,,,,,,0,0

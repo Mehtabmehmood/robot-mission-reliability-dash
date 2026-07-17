@@ -1,0 +1,17 @@
+item,detail
+source_database,api/data/webcontrol.db
+cleaned_database,bi_project/cleaned_database/webcontrol_cleaned.db
+created_for,"Power BI dashboarding, SQL preparation, and Python forecasting/anomaly notebooks"
+known_source_issue,The source SQLite file reports database disk image is malformed; execution_events is excluded from the cleaned DB.
+timestamp_rule,Rows are kept when Unix timestamps are between 1700000000 and 1900000000.
+duration_rule,Durations below 0 or above 86400 seconds are set to NULL instead of trusted.
+log_rule,Readable execution_logs rows are retained even when the execution_id has no matching clean execution row; is_orphan_execution flags this.
+power_bi_model_note,Use executions_clean as the main fact table; join logs/tasks/snapshots by execution_id and maps/missions by map_id/mission_id.
+row_count_executions_clean,67
+row_count_execution_logs_clean,1118
+row_count_execution_tasks_clean,159
+row_count_execution_snapshots_clean,104
+row_count_maps_clean,9
+row_count_missions_clean,6
+row_count_orphan_log_execution_ids,30
+row_count_duration_cleaned_to_null,21
